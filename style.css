@@ -5,6 +5,7 @@
   margin: 00;
 }
 
+/* First Section with the header */
 .sectionOne {
   /* flex: 1; */
   background-color: #1f2937;
@@ -48,23 +49,12 @@ a {
   margin-bottom: 100px;
 }
 
-
 .box .hero {
   font-size: 48px;
   font-weight: 900;
   color: #f9faf8;
   /* padding: 10px; */
 }
-
-/**/
-/* .box p { */
-/*   /* justify-content: center; */
-*/
-/*   /* align-items: center; */
-*/
-/*   /* padding: 16px; */
-*/
-/* } */
 
 .box .secondary {
   font-size: 18px;
@@ -90,4 +80,39 @@ button {
 script {
   display: none !important;
   ;
+}
+
+.sectionTwo {
+  /* padding: 16px; */
+  align-items: center;
+  gap: 24px;
+}
+
+.sectionTwo .content {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 24px;
+  /* align-items: flex-start; */
+}
+
+.sectionTwo .slide {
+  display: flex;
+  /* flex-direction: rowo; */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.sectionTwo .header {
+  font-size: 36px;
+  font-weight: 900;
+
+}
+
+.sectionTwo img {
+  height: 100px;
+  width: 100px;
+  border-radius: 20px;
+  border: 5px solid #3882f6;
 }
