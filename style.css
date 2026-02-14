@@ -150,6 +150,32 @@ script {
   font-weight: 700;
 }
 
+.sectionFour {
+  align-items: center;
+  padding: 100px;
+}
+
+.sectionFour .content {
+  background-color: #3882f6;
+  color: white;
+  padding: 40px 200px;
+  border-radius: 4px;
+  /* flex setting */
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.sectionFour .call {
+  font-weight: 700;
+}
+
+.sectionFour button {
+  border: solid 1px white;
+}
+
 .footer {
   background-color: #1f2937;
   color: white;
