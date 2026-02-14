@@ -123,3 +123,29 @@ script {
   font-size: 14px;
   line-height: 1.2;
 }
+
+.sectionThree {
+  background-color: #e5e7eb;
+  text-align: center;
+  gap: 20px;
+}
+
+.sectionThree .content {
+  display: flex;
+  flex-direction: column;
+  padding: 100px;
+}
+
+.sectionThree .qoute {
+  font-size: 36px;
+  font-weight: 300;
+  padding: 24px 0;
+  font-style: italic;
+  color: #1f2937;
+}
+
+.sectionThree p {
+  align-items: flex-end;
+  font-size: 16px;
+  font-weight: 700;
+}
